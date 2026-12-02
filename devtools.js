@@ -35,7 +35,8 @@ setTimeout(function () {
   var start = Date.now();
   while (Date.now() - start < 300) {}  // busy loop, blocks the page
 }, 2000);
-// ===== Debugging: Happiness Report (has a bug!) =====
+// ===== Debugging: Happiness Report (FIXED) =====
+// Bug was: total / (pets.length - 1)  → divided by 0 with one pet
 document.getElementById("report-button").addEventListener("click", happinessReport);
 
 function happinessReport() {
