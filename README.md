@@ -1,8 +1,15 @@
 # My Giga Pet
 
-**Fizza Baig · CIT 384 · Project 2**
+Fizza Baig · CIT 384 · Project 3 – Chrome DevTools
 
 My Giga Pet is a browser game inspired by my cat Muffin. Players can name their pet, give it treats, play, exercise, take a walk, nap, and try on outfits. The game starts with Muffin. Use **Add a friend** to choose and name up to four brown tabby cats or dogs. The pet changes poses and reacts to each activity.
+
+## Project 3: Chrome DevTools
+
+This is a copy of my Project 2 game, used to practice Chrome DevTools.
+
+- `devtools.js` – console logging examples, browser errors (404, TypeError, Violation), and a Happiness Report bug that I debugged and fixed
+- `assets/Project3-DevTools-FizzaBaig.pdf` – write-up with labeled screenshots
 
 ## Controls
 
